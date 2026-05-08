@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "91738346140",
+    "firebase_url": "https://smartnotes-51729-default-rtdb.firebaseio.com",
+    "project_id": "smartnotes-51729",
+    "storage_bucket": "smartnotes-51729.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:91738346140:android:6dece8d4c4107868b11359",
+        "android_client_info": {
+          "package_name": "com.example.smartnotes"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDtpQ9llUOktvpr-arlnlNl63-Kxao975U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

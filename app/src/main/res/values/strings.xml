@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Smart Notes</string>
+    <string name="add_note">Thêm ghi chú</string>
+    <string name="note_detail">Chi tiết ghi chú</string>
+    <string name="note_title">Tiêu đề</string>
+    <string name="note_content">Nội dung</string>
+    <string name="save">Lưu</string>
+    <string name="save_changes">Lưu thay đổi</string>
+    <string name="offline">Offline</string>
+    <string name="offline_mode">Đang ở chế độ offline – Dữ liệu sẽ đồng bộ khi có kết nối</string>
+    <string name="no_notes">Chưa có ghi chú nào.\nNhấn + để tạo mới!</string>
+    <string name="note_saved">Ghi chú đã được lưu</string>
+    <string name="note_saved_offline">Đã lưu offline – sẽ đồng bộ khi có mạng</string>
+    <string name="note_updated">Ghi chú đã được cập nhật</string>
+    <string name="note_updated_offline">Đã cập nhật offline – sẽ đồng bộ khi có mạng</string>
+    <string name="title_required">Vui lòng nhập tiêu đề</string>
+    <string name="synced_notes">Đã đồng bộ %d ghi chú offline</string>
+    <string name="note_offline_warning">Ghi chú này đang ở chế độ offline, chưa được đồng bộ lên server</string>
+</resources>
